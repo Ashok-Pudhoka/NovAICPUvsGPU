@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+cpu-vm/results/
+gpu-vm/results/
+.dataset-cache/
+comparison/
+~$*
