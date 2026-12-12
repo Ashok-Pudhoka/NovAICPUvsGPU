@@ -1,4 +1,4 @@
-# CPU VM application (device = cpu)
+## CPU VM application (device = cpu)
 
 ResNet-50 image classification on **CPU only**: a Flask web app plus a command-line benchmark.
 The code is identical to `../gpu-vm` except for `config.py` (`DEVICE = "cpu"`), `requirements.txt`
