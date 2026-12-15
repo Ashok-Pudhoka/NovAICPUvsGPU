@@ -1,4 +1,4 @@
-# Azure AI Image Classification – CPU vs GPU Performance Comparison
+## Azure AI Image Classification – CPU vs GPU Performance Comparison
 
 A classroom-ready Azure AI infrastructure practical. Students upload the **same 100 photographs** to two Azure
 Ubuntu VMs, one **CPU-only** and one with an **NVIDIA T4 GPU**. Both VMs run the **same pretrained ResNet-50 model**
